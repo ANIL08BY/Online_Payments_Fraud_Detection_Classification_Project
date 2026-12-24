@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+xgboost
+catboost
+tensorflow
+huggingface_hub
+python-dotenv

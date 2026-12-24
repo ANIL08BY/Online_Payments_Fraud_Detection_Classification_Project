@@ -1,0 +1,33 @@
+# Eğitilmiş Model Klasörü ve Model Dosyaları (Hugging Face Hub'da barındırılır)
+models_fraud/
+*.pkl
+*.joblib
+*.keras
+*.h5
+
+# Veri Seti Arşivleri
+*.csv
+*.zip
+
+# Ortam Değişkenleri ve Gizli Anahtarlar
+.env
+.streamlit/secrets.toml
+
+# Sanal Ortamlar (Virtual Environments)
+.venv/
+venv/
+env/
+
+# Python ve Jupyter Önbellek Dosyaları
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# İşletim Sistemi ve IDE Dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# CatBoost Eğitim Dosyaları
+catboost_info/
